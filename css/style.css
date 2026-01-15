@@ -150,6 +150,15 @@ footer {
 	border:solid;
 }
 
+.banner-footer:nth-child(3){
+	border-radius: 2rem;
+}
+
+.name_video_comment{
+	margin-left: 1rem;
+	margin-bottom: 10px;
+}
+
 /* ---------------------
 Regole per evidenziare i blocchi 
 da rimuovere una volta concluso
