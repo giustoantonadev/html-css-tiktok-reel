@@ -63,6 +63,7 @@ button{
 	border: none;
 	color: white;
 	background:none;
+	font-size: 16px;
 }
 
 .user-menu-header :nth-child(2),
@@ -80,12 +81,39 @@ footer {
 	left: 0;
 	right: 0;
 	bottom: 0;
-	color: #fff;
+	color: #fffdfd;
+	font-size: 12px;
 
 	/* Inserisci qui sotto 
 	le tue regole, se necessario. */
 }
 
+.banner-footer{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	font-size: 20px;
+	background-color: black;
+
+	span{
+		font-size: 10px;
+		margin-bottom: 5px;
+	}
+
+}
+
+.banner-footer:nth-child(2),{
+	color: rgba(255, 255, 255, 0.562);
+}
+
+.end-banner-buttons{
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 4px;
+}
 /* Sidebar */
 .sidebar {
 	display: flex;
