@@ -69,6 +69,10 @@ button{
 .user-menu-header :nth-child(3){
     color: rgba(255, 255, 255, 0.551);
 }
+
+.user-menu-header :nth-child(4){
+	border-bottom: 2px solid;
+}
 /* Footer */
 
 footer {
