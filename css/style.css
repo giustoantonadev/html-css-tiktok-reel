@@ -36,6 +36,39 @@ video {
 	le tue regole, se necessario. */
 }
 
+.user-menu-header{
+	font-size: large;
+	padding-top: 1rem;
+	color: white;
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	gap: 0.5rem;
+
+}
+
+.user-menu-header i:first-child{
+	font-size: larger;
+	margin-right: auto;
+	margin-left: 10px;
+}
+
+.user-menu-header i:last-child{
+	font-size: larger;
+	margin-left: auto;
+	margin-right: 10px;
+}
+
+button{ 
+	border: none;
+	color: white;
+	background:none;
+}
+
+.user-menu-header :nth-child(2),
+.user-menu-header :nth-child(3){
+    color: rgba(255, 255, 255, 0.551);
+}
 /* Footer */
 
 footer {
